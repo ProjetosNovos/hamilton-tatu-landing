@@ -2288,6 +2288,25 @@ button { font: inherit; cursor: pointer; border: none; background: none; color: 
 }
 .fb-dot { color: rgba(255, 255, 255, 0.15); font-size: 14px; }
 
+.footer-dev {
+  text-align: center;
+  padding: 18px 0 0;
+  margin-top: 12px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  font-size: 11px;
+  color: #6b6b75;
+  letter-spacing: 0.5px;
+}
+.footer-dev a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: opacity 0.2s;
+}
+.footer-dev a:hover {
+  opacity: 0.7;
+}
+
 @media (max-width: 1024px) {
   .footer-inner {
     grid-template-columns: 1fr 1fr;
